@@ -9,17 +9,18 @@ Data is kept in memory and is lost when the program exits.
 Requires **Java 17 or newer**. No external libraries.
 
 ```bash
-cd RideWise
+git clone https://github.com/ahtishamkhan5678/ride-wise.git
+cd ride-wise
 javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
-In IntelliJ IDEA, open the `RideWise` folder and run `src/Main.java`.
+In IntelliJ IDEA, open the `ride-wise` folder and run `src/Main.java`.
 
 ## Folder structure
 
 ```
-RideWise/
+ride-wise/
 ├── README.md
 └── src/
     ├── Main.java                 Console menu and wiring
