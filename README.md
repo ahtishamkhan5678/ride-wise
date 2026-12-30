@@ -4,6 +4,12 @@ A Java console application that registers riders and drivers, matches them using
 pluggable strategy, tracks each ride's status and calculates the fare.
 Data is kept in memory and is lost when the program exits.
 
+## Demo
+
+[![RideWise terminal walkthrough](docs/demo.gif)](docs/demo.mp4)
+
+[Watch the full-quality video](docs/demo.mp4) (2 min 6 sec, no sound)
+
 ## How to run
 
 Requires **Java 17 or newer**. No external libraries.
@@ -22,6 +28,7 @@ In IntelliJ IDEA, open the `ride-wise` folder and run `src/Main.java`.
 ```
 ride-wise/
 ├── README.md
+├── docs/                         Demo GIF and video
 └── src/
     ├── Main.java                 Console menu and wiring
     ├── model/                    Rider, Driver, Ride, FareReceipt, Location, RideStatus, VehicleType
